@@ -257,7 +257,6 @@ button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
 .timeline-card h3 { font-size: 0.97rem; font-weight: 700; color: var(--text); }
 .timeline-badge { font-size: 0.72rem; font-weight: 600; padding: 3px 10px; border-radius: 50px; background: var(--brand-soft); color: var(--brand); white-space: nowrap; }
 .badge-current { background: linear-gradient(135deg, #10b981, #059669); color: #fff !important; -webkit-text-fill-color: #fff; }
-.timeline-company { font-size: 0.86rem; font-weight: 600; color: var(--brand); margin-bottom: 10px; }
 .timeline-card ul { padding-left: 18px; font-size: 0.87rem; color: var(--muted-text); line-height: 1.78; }
 .dark-mode .timeline-card ul { color: var(--muted-text); }
 
